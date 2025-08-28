@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "639838837815",
+    "project_id": "straypicks-13c0b",
+    "storage_bucket": "straypicks-13c0b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639838837815:android:6736b06b4a7814bcf573b2",
+        "android_client_info": {
+          "package_name": "com.straypicks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASULucsPMVhwzYENBFrA9hd92GpSKOtnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
